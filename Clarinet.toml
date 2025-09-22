@@ -5,8 +5,23 @@ authors = []
 telemetry = false
 cache_dir = './.cache'
 requirements = []
+[contracts.community-access]
+path = 'contracts/community-access.clar'
+clarity_version = 2
+epoch = 2.5
+
+[contracts.digital-preservation]
+path = 'contracts/digital-preservation.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.intergenerational-sharing]
 path = 'contracts/intergenerational-sharing.clar'
+clarity_version = 2
+epoch = 2.5
+
+[contracts.story-collection]
+path = 'contracts/story-collection.clar'
 clarity_version = 2
 epoch = 2.5
 
